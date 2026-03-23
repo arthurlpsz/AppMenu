@@ -11,8 +11,8 @@ export default function Layout() {
           drawerLabel: 'Início'
         }}/>
       <Drawer.Screen name="sobre"        
-          options={{title:'Home',
-          drawerLabel: 'Início'
+          options={{title:'Sobre a empresa',
+          drawerLabel: 'Sobre Nós'
         }}/>
     </Drawer>
   )
